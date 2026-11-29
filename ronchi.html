@@ -16,106 +16,132 @@
 </div>
 
 <div class='grid-container'>
-	<div class='grid-item'> <a href='#about'>About</a>                             </div>
-	<div class='grid-item'>	<a href='#mirrorQuality'>Mirror quality</a>            </div>
-	<div class='grid-item'>	<a href='#accuracy'>Ronchi accuracy</a>                </div>
-	<div class='grid-item'>	<a href='#tester'>The tester</a>                       </div>
-	<div class='grid-item'>	<a href='#instructions'>Instructions</a>               </div>
-	<div class='grid-item'>	<a href='#RonchiTape'>Ronchi Tape Test</a>             </div>
-	<div class='grid-item'>	<a href='#null'>Software nulling</a>                   </div>
-	<div class='grid-item'>	<a href='#double'>Double Ronchi Test</a>               </div>
-	<div class='grid-item'>	<a href='#grid'>Grid/Hartmann test</a>                 </div>
-	<div class='grid-item'>	<a href='#wire'>Ronchi wire test</a>                   </div>
-	<div class='grid-item'>	<a href='#atFocus'>At focus</a>	                       </div>
-	<div class='grid-item'>	<a href='#hyperbolic'>Hyperbolics</a>                  </div>
-   	<div class='grid-item'>	<a href='#math'>Math</a>                               </div>
+	<div class='grid-item'> <a href='#about'>About</a>                  </div>
+	<div class='grid-item'>	<a href='#mirrorQuality'>Mirror quality</a> </div>
+	<div class='grid-item'>	<a href='#accuracy'>Ronchi accuracy</a>     </div>
+	<div class='grid-item'>	<a href='#tester'>The tester</a>            </div>
+	<div class='grid-item'>	<a href='#instructions'>Instructions</a>    </div>
+	<div class='grid-item'>	<a href='#RonchiTape'>Ronchi Tape Test</a>  </div>
+	<div class='grid-item'>	<a href='#null'>Software nulling</a>        </div>
+	<div class='grid-item'>	<a href='#double'>Double Ronchi Test</a>    </div>
+	<div class='grid-item'>	<a href='#grid'>Grid/Hartmann test</a>      </div>
+	<div class='grid-item'>	<a href='#wire'>Ronchi wire test</a>        </div>
+	<div class='grid-item'>	<a href='#atFocus'>At focus</a>	            </div>
+	<div class='grid-item'>	<a href='#hyperbolic'>Hyperbolics</a>       </div>
+   	<div class='grid-item'>	<a href='#math'>Math</a>                    </div>
 </div>
 
 <br>
-<div class='inputDiv'>
+<div class='floatLeftDiv'>
 	Units
 	<input name='UOM' value='inches' type='radio'>inches
 	<input name='UOM' value='metric' type='radio'>mm
-	&emsp; Mirror diameter = <input class='inputText' name='mirrorDia' value='12' onfocus='select()' type='text'>
-	&emsp; Radius of curvature (RoC) = <input class='inputText' name='radiusOfCurvature' value='120' onfocus='select()' type='text'>
-	Focal length = <input class='inputText' name='focalLength' value='60' onfocus='select()' type='text'>
-	Focal ratio = <input class='inputText' name='focalRatio' value='5' onfocus='select()' type='text'>
-	&emsp; Central obstruction = <input class='inputText' name='centralObstruction' value='2.6' onfocus='select()' type='text'>
 	<br>
-	Grating freq. (bars per unit of meas.) = <input class='inputText' name='gratingFreq' value='100' onfocus='select()' type='text'>
-	&emsp; Grating offset from RoC = <input class='inputText' name='gratingROCOffset' value='-0.2' onfocus='select()' type='number' step='0.002'>
+	<br>Mirror diameter <input class='inputText' name='mirrorDia' value='12' onfocus='select()' type='text'>
+	<br>Radius of curvature (RoC) <input class='inputText' name='radiusOfCurvature' value='120' onfocus='select()' type='text'>
+	<br>Focal length <input class='inputText' name='focalLength' value='60' onfocus='select()' type='text'>
+	&emsp; Focal ratio <input class='inputText' name='focalRatio' value='5' onfocus='select()' type='text'>
+	<br>Central obstruction <input class='inputText' name='centralObstruction' value='2.6' onfocus='select()' type='text'>
+	<br>
+	<br>Grating freq. (bars per unit of meas.) <input class='inputText' name='gratingFreq' value='100' onfocus='select()' type='text'>
+	<br>Grating offset RoC <input class='inputText' name='gratingROCOffset' value='-0.2' onfocus='select()' type='number' step='0.002'>
 	<input id='sliderROCOffset' min='-1' max='1' step='0.002' type='range'/>
-	&emsp; Parab. correction = <input class='inputText' name='userParabolicCorrection' value='1.0' onfocus='select()' type='number' step='0.1'>
+	<br>Parab. correction <input class='inputText' name='userParabolicCorrection' value='1.0' onfocus='select()' type='number' step='0.1'>
 	<input id='sliderParabolicCorrection' min='0' max='2' step='0.02' type='range'/>
-	&emsp; Circular zonal rulers = <input class='inputText' name='circularZonalRulerCount' value='4' onfocus='select()' type='text'>
-	<p>
-	Invert bands
+	<br>
+	<br>Invert bands
 	<input name='invertBands' value='on' type='radio'>on
 	<input name='invertBands' value='off' type='radio'>off
-	&emsp; Nulled bullseye zones
+	<br>Nulled bullseye zones
 	<input name='showBullseyeZones' value='on' type='radio'>on
 	<input name='showBullseyeZones' value='off' type='radio'>off
-	&emsp; Ronchi grid/Hartmann
+	<br>Ronchi grid/Hartmann
 	<input name='RonchiGrid' value='on' type='radio'>on
 	<input name='RonchiGrid' value='off' type='radio'>off
-	&emsp; &emsp; Slide Ronchi bands left/right
+	<span style='display: none;'>
+		<br>Gradient view
+		<input name='showGradients' value='on' type='radio'>on
+		<input name='showGradients' value='off' type='radio'>off
+	</span>
+	<br>Slide bands horiz
 	<input class='inputText' name='RonchiBandsLeftRight' value='0' onfocus='select()' type='number' step='0.1' min='-0.5' max='0.5'>
 	<input id='sliderRonchiBandsLeftRight' min='-0.5' max='0.5' step='0.1' type='range'/>
+	<br>Circular zonal rulers <input class='inputText' name='circularZonalRulerCount' value='4' onfocus='select()' type='text'>
 	<br>
-	<br>
-	Show pasted image
+	<br>Show pasted image
 	<input name='pastedImageActive' value='on' type='radio'>on
 	<input name='pastedImageActive' value='no' type='radio'>off
-	&emsp; transparency <input class='inputText' id='pastedImageTransparency' value='0.9' onfocus='select()' type='number' step='.02' min='0.0' max='1.0'>
-	x offset <input class='inputText' id='pastedImageOffsetX' value='0' onfocus='select()' type='number' step='1'>
-	y offset <input class='inputText' id='pastedImageOffsetY' value='0' onfocus='select()' type='number' step='1'>
-	name <input class='inputTextLong' id='pastedImageName' value='' onfocus='select()'>
+	<br>transparency <input class='inputText' id='pastedImageTransparency' value='0.9' onfocus='select()' type='number' step='.02' min='0.0' max='1.0'>
+	&emsp; name <input class='inputTextLong' id='pastedImageName' value='' onfocus='select()'>
+	<br>x offset <input class='inputText' id='pastedImageOffsetX' value='0' onfocus='select()' type='number' step='1'>
+	&emsp; y offset <input class='inputText' id='pastedImageOffsetY' value='0' onfocus='select()' type='number' step='1'>
 	<br>
-	Save and get data to local storage
-	<input id='btnPutData' value='Save data named ' type='button'>
+	<br>Save and get data using local storage
+	<br><input id='btnPutData' value='Save data named ' type='button'>
 	<input class='inputText' name='dataName' value='My data' onfocus='select()' type='text'>
 	<input id='btnGetData' value='Get data' type='button'>
-	&emsp; <input id='btnShowDataNames' value='Show saved data names' type='button'>
-	<input id='btnDeleteData' value='Delete saved data' type='button'>
-	&emsp; &emsp; <b>Examples:</b> My 13.2 inch F3 mirror
-	<input id='btnPasteExampleRonchigram13Inside'  value='inside RoC'  type='button' class='exBtn'>
+	<br><input id='btnShowDataNames' value='Show saved names' type='button'>
+	<input id='btnDeleteData' value='Delete all saved data' type='button'>
+	<br>
+	<br>Examples: My 13.2 inch F3 mirror
+	<br><input id='btnPasteExampleRonchigram13Inside'  value='inside RoC'  type='button' class='exBtn'>
 	<input id='btnPasteExampleRonchigram13Outside' value='outside RoC' type='button' class='exBtn'>
 	<input id='btnPasteExampleRonchigram13Doubled' value='doubled'     type='button' class='exBtn'>
 	<input id='btnPasteExampleRonchigramGrid'      value='grid'        type='button' class='exBtn'>
 </div>
 
-<div id='RonchigramMatchDiv' class='floatLeftRonchigramsDiv'>
-	<!-- canvas added in JavaScript --> 
-</div>
-<div id='RonchigramNullDiv' class='floatLeftRonchigramsDiv'>
+<div id='RonchigramMatchDiv' class='floatLeftDiv'>
 	<!-- canvas added in JavaScript --> 
 </div>
 
-<div id='zonalErrorsTableDiv' class='zonalErrorsTableDiv'>
-	<b>Zonal slope errors: manual manipulation</b>
-	<p>
-	<input id='btnSortZonalCorrectionTableByZone' value='Sort zones' type='button'>
-	&emsp; <input id='btnCopyBands' value='Use Ronchi bands' type='button'>
-	<input id='btnUseZonalRuler' value='Use zonal ruler' type='button'>
+<div id='RonchigramNullDiv' class='floatLeftDiv'>
+	<!-- canvas added in JavaScript --> 
+</div>
+
+<div id='tapeBandsDiv' class='floatLeftDiv'>
+	<!-- text added in JavaScript -->
+</div>
+
+<div id='matchBandsDiv' class='floatLeftDiv'>
+	<!-- canvas added in JavaScript --> 
+</div>
+
+<div class='clearFloat'></div>
+
+<div class='floatLeftDiv'>
+	<p><input id='btnSortZonalCorrectionTableByZone' value='Sort zones' type='button'>
+	<br><input id='btnCopyBands' value='Use Ronchi bands' type='button'>
+	<br><input id='btnUseZonalRuler' value='Use zonal ruler' type='button'>
 	<br>
-	<input id='btnResetCorrectionFactors' value='Reset corrections to 1' type='button'>
-	<input id='btnSaveCorrections' value='Save corrections' type='button'>
-	<input id='btnRestoreCorrections' value='Restore corrections' type='button'>
+	<br><input id='btnResetCorrectionFactors' value='Reset corrections to 1' type='button'>
+	<br><input id='btnSaveCorrections' value='Save corrections' type='button'>
+	<br><input id='btnRestoreCorrections' value='Restore corrections' type='button'>
 	<br>
+	<br>
+	<br><input id='btnNormalizedML' value='Normalized view' type='button'>
+	<br><input id='btnTornadoML' value='Tornado view' type='button'>
+</div>
+
+<div class='floatLeftDiv'>
 	<table id='zonalCorrectionTable'>
-	<tbody id='zonalCorrectionTableBody'>
-		<!-- zonal rows added in JavaScript -->
-	</tbody>
+		<thead>
+			<tr> <th colspan='3'>Zonal Corrections <th colspan='3'>Zonal Readings
+			<tr> <th>Zone <th>Adjust <th>Range <th>Low <th>Reading <th>High
+		</thead>
+		<tbody id='zonalCorrectionTableBody'>
+			<!-- zonal rows added in JavaScript -->
+		</tbody>
 	</table>
 </div>
 
-<div id='MLErrorsDiv' class='MLErrorsDiv'>
-	<b>M-L errors with tolerance envelope</b>
-	<p>
+<div class='floatLeftDiv'>
+	<b>Milles-Lecroix tolerance envelope</b>
+	<br>
+	<br>
 	<div id='MLErrorsViewDiv'>
 		<!-- canvas created in JavaScript -->
 	</div>
-	<p>M-L Peak-Valley: <label id='MLErrorsLabel' for=''></label>
+	<br>M-L Peak-Valley: <label id='MLErrorsLabel' for=''></label>
 	<br>Include parab. correction?
 		<input name='includeParabCorr' value='yes' type='radio'>yes
 		<input name='includeParabCorr' value='no' type='radio'>no
@@ -125,9 +151,8 @@
 <div class='clearFloat'></div>
 
 <div id='waveNotes'></div>
-<div id='tapeBandsDiv'> <!-- text added in JavaScript --> </div>
 
-<div id='discussionDiv' class='discussionDiv'>
+<div>
 	<h4>Ronchigram notes</h4>
 	<p>Positive grating offsets indicate that the grating is outside the RoC.
 	<p>It is important to measure the clear diameter of the mirror and the RoC: accuracy is proportional to the mirror's clear diameter ^4 divided by the radius of curvature ^3.
@@ -135,9 +160,8 @@
 	<p><b>Match the edge first</b>. This mimics how we focus a star.
 	<p>The <b>software nulled</b> Ronchigram shows the mirror de-parabolized. Bands that are not straight indicate zones that are under or over corrected.
 	<p>The <b>grid</b> analyzes Ronchigrams made with a grid grating or a Hartmann mask across the mirror's face. See <a href='#grid'>grid testing section</a>.
-</div>
+	<br><br>
 
-<div id='zonalErrorsNotesDiv' class='zonalErrorsNotesDiv'>
 	<h4>Zonal slope errors notes</h4>
 	<p>The center zone is zero and the edge zone is 1. Zones can be entered in any order.
 	<p>The correction factor is the parabolic correction for the zone, ranging from 0 for spherical to 1 for full parabolic correction.
@@ -147,15 +171,15 @@
 	<p>Look <a href='https://www.youtube.com/watch?v=NVlI_PUor-0' target='_blank'>here for a video explaining how to use the zonal slope errors</a>.
 	<p>For more, see <a href='ratemirrors.html' target='_blank'>Rating a Mirror</a> and <a href='NewtDesigner.html#diffractionAiryDisk' target='_blank'>Newtonian Telescope Designer, section on the Airy Disk</a>.
 	<br>Also see my <a href='PitchLapCalc.html' target='_blank'>pitch lap calculator</a> for strokes and lap patterns to match with polishing down the relatively high zones of the mirror.
-</div>
+	<br><br>
 
-<div id = 'MLToleranceNotesDiv' class='MLToleranceNotesDiv'>
 	<h4>Milles-Lacroix tolerance envelope notes</h4>
 	<p>If the mirror's zonal slopes are within the tolerance envelope, then the reflected light rays geometrically pass through the Airy disk.
 	<p>While the mirror's center rays reflect nearly straight through the Airy disk, the mirror's edge rays are angled through the Airy disk. Consequently the mirror's edge is more constrained than the mirror's center. This creates a tolerance envelope that looks like a tornado.
 	<p>A zone that sits 'high' on the M-L graph is undercorrected and high. That zone needs more polishing.
 	<p>All M-L tolerance tornadoes have the same shape when normalized.
 	<p><img alt='' loading='' class='' src='JoyOfMirrorMaking/MLToleranceTornado12F5.jpg'><br>
+	<p>A table of zonal readings is also included, showing how the Ronchi band corrections relate to Foucault zonal readings. The zonal readings are for a moving light source such as a Ronchi grating where the light passes through half of the grating on the way to the mirror then returns through the half of the grating. Foucault readings can be entered to ascertain their impact on the Ronchigrams.
 </div>
 
 <div class='clearFloat'></div>
@@ -522,7 +546,7 @@
 
 	<p>It is possible to extract critical information using a quality grating of greater than 100 bars per inch (lpi) [4 bars per millimeter] under good seeing conditions and thermally stabilized optics if the grating is slowly racked back and forth focus where one to three bands cross the illuminated disc. It is critical that the tester have experience judging how the Ronchi bands change dynamically. With care defects to 1/10 wavefront cam be discerned.
 
-	<a name='Hyberbolic'></a>
+	<a name='hyperbolic'></a>
 	<h4>Hyberbolic mirrors</h4>
 
 	<p>Here is a <a href='https://quinsightspectre.com/wp-content/uploads/2025/12/Figuring-Notes-Hypergraph.pdf' target='_blank'>report by a senior optical engineer</a> who used my Ronchi Calc to figure a hyperbolic mirror.

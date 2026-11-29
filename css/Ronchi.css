@@ -24,6 +24,16 @@ html {
 	text-align: right;
 }
 
+.constantWidthLabelWide {
+  display: inline-block;
+  width: 130px;
+}
+
+.constantWidthLabelNarrow {
+  display: inline-block;
+  width: 70px;
+}
+
 .inputText {
 	width: 60px;
 }
@@ -32,7 +42,7 @@ html {
 	width: 75px;
 }
 
-#sliderOffset, #sliderParabolicCorrection {
+#sliderROCOffset, #sliderParabolicCorrection {
 	width: 150px;
 	vertical-align: middle;
 }
@@ -42,45 +52,13 @@ html {
 	padding: 10px;
 }
 
-.inputDiv {
-	padding: 5px;
-	// don't breakup explanatory text from the user input area
-	white-space: nowrap;
+
+#tapeBandsDiv {
+	width: 1500px;
 }
 
-.floatLeftRonchigramsDiv {
+.floatLeftDiv {
 	float: left;
-	padding: 5px;
-}
-
-.zonalErrorsTableDiv {
-	float: left;
-	padding: 0px 15px 15px 15px;
-}
-
-.zonalErrorsViewDiv {
-	float: left;
-}
-
-.MLErrorsDiv {
-	float: left;
-}
-
-.discussionDiv {
-	float: left;
-	width: 30%;
-	padding: 5px;
-}
-
-.zonalErrorsNotesDiv {
-	float: left;
-	width: 30%;
-	padding: 5px;
-}
-
-.MLToleranceNotesDiv {
-	float: left;
-	width: 30%;
 	padding: 5px;
 }
 
@@ -89,7 +67,7 @@ html {
 }
 
 .exBtn {
-	width: 100px;
+	width: 85px;
 }
 
 @media all and (min-width: 0px) {
