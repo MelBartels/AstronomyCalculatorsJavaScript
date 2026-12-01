@@ -58,11 +58,6 @@
 	<br>Ronchi grid/Hartmann
 	<input name='RonchiGrid' value='on' type='radio'>on
 	<input name='RonchiGrid' value='off' type='radio'>off
-	<span style='display: none;'>
-		<br>Gradient view
-		<input name='showGradients' value='on' type='radio'>on
-		<input name='showGradients' value='off' type='radio'>off
-	</span>
 	<br>Slide bands horiz
 	<input class='inputText' name='RonchiBandsLeftRight' value='0' onfocus='select()' type='number' step='0.1' min='-0.5' max='0.5'>
 	<input id='sliderRonchiBandsLeftRight' min='-0.5' max='0.5' step='0.1' type='range'/>
@@ -82,34 +77,36 @@
 	<input id='btnGetData' value='Get data' type='button'>
 	<br><input id='btnShowDataNames' value='Show saved names' type='button'>
 	<input id='btnDeleteData' value='Delete all saved data' type='button'>
-	<br>
-	<br>Examples: My 13.2 inch F3 mirror
-	<br><input id='btnPasteExampleRonchigram13Inside'  value='inside RoC'  type='button' class='exBtn'>
-	<input id='btnPasteExampleRonchigram13Outside' value='outside RoC' type='button' class='exBtn'>
-	<input id='btnPasteExampleRonchigram13Doubled' value='doubled'     type='button' class='exBtn'>
-	<input id='btnPasteExampleRonchigramGrid'      value='grid'        type='button' class='exBtn'>
 </div>
 
-<div id='RonchigramMatchDiv' class='floatLeftDiv'>
-	<!-- canvas added in JavaScript --> 
+<div id='RonchigramMatchDiv' class='floatLeftDiv'> <!-- canvas added in JavaScript --> </div>
+
+<div id='RonchigramNullDiv' class='floatLeftDiv'> <!-- canvas added in JavaScript --> </div>
+
+<div id='matchBandsNotesDiv' class='floatLeftDiv'>
+	<br><b>Notes:</b> blue rulers indicate user pasted Ronchigram band centers. Red rulers indicate where bands should lie.
+	<br>Adjust 'invert bands', 'parabolic correction', 'RoC offset', 'slide bands'.
+	<br>Finally adjust individual 'zonal corrections' to align red and blue rulers.
+	<br>Double the grating frequency for finer inspection.
 </div>
 
-<div id='RonchigramNullDiv' class='floatLeftDiv'>
-	<!-- canvas added in JavaScript --> 
-</div>
-
-<div id='tapeBandsDiv' class='floatLeftDiv'>
-	<!-- text added in JavaScript -->
-</div>
-
-<div id='matchBandsDiv' class='floatLeftDiv'>
-	<!-- canvas added in JavaScript --> 
-</div>
+<div id='matchBandsDiv' class='floatLeftDiv'> <!-- text and canvas added in JavaScript --> </div>
 
 <div class='clearFloat'></div>
 
 <div class='floatLeftDiv'>
-	<p><input id='btnSortZonalCorrectionTableByZone' value='Sort zones' type='button'>
+	<br><b>Examples:</b>
+	<br>My 13.2 inch F3 mirror &emsp; &emsp; 
+	<br>
+	<br><input id='btnPasteExampleRonchigram13Inside'  value='inside RoC'  type='button' class='exBtn'>
+	<br><input id='btnPasteExampleRonchigram13Outside' value='outside RoC' type='button' class='exBtn'>
+	<br><input id='btnPasteExampleRonchigram13Doubled' value='doubled'     type='button' class='exBtn'>
+	<br><input id='btnPasteExampleRonchigramGrid'      value='grid'        type='button' class='exBtn'>
+</div>
+
+<div class='floatLeftDiv'>
+	<br><br>
+	<br><input id='btnSortZonalCorrectionTableByZone' value='Sort zones' type='button'>
 	<br><input id='btnCopyBands' value='Use Ronchi bands' type='button'>
 	<br><input id='btnUseZonalRuler' value='Use zonal ruler' type='button'>
 	<br>
@@ -135,13 +132,13 @@
 </div>
 
 <div class='floatLeftDiv'>
-	<b>Milles-Lecroix tolerance envelope</b>
+	<br><b>Milles-Lecroix tolerance envelope</b>
 	<br>
 	<br>
 	<div id='MLErrorsViewDiv'>
 		<!-- canvas created in JavaScript -->
 	</div>
-	<br>M-L Peak-Valley: <label id='MLErrorsLabel' for=''></label>
+	M-L Peak-Valley: <label id='MLErrorsLabel' for=''></label>
 	<br>Include parab. correction?
 		<input name='includeParabCorr' value='yes' type='radio'>yes
 		<input name='includeParabCorr' value='no' type='radio'>no
@@ -150,7 +147,12 @@
 
 <div class='clearFloat'></div>
 
+<br>
 <div id='waveNotes'></div>
+<br>
+<div id='tapeBandsDiv'> <!-- text added in JavaScript --> </div>
+
+<div class='clearFloat'></div>
 
 <div>
 	<h4>Ronchigram notes</h4>
@@ -159,6 +161,7 @@
 	<p>To <b>match</b> bands, drag and drop your mirror's Ronchigram, or copy and paste it into the browser page (if necessary, open the image in a program then copy from there). To remove the image press the escape key. Match by adjusting the grating offset.
 	<p><b>Match the edge first</b>. This mimics how we focus a star.
 	<p>The <b>software nulled</b> Ronchigram shows the mirror de-parabolized. Bands that are not straight indicate zones that are under or over corrected.
+	<p>After a Ronchigram is pasted into the webpage, <b>'Ronchi Tape Band Matchup'</b> appears. Follow the notes.
 	<p>The <b>grid</b> analyzes Ronchigrams made with a grid grating or a Hartmann mask across the mirror's face. See <a href='#grid'>grid testing section</a>.
 	<br><br>
 
@@ -167,6 +170,7 @@
 	<p>The correction factor is the parabolic correction for the zone, ranging from 0 for spherical to 1 for full parabolic correction.
 	<p>When working with a pasted in Ronchigram, alter the zonal parabolic corrections to aligne the pasted Ronchigram's bands. If you increase correction above one then the mirror is undercorrected. Here the undercorrected mirror is fixed by overcorrecting the zonal error.
 	<p>The M-L (Millies-Lacroix) tolerance ensures that the light rays geometrically pass through the Airy Disk.
+	<p>A Foucault styled table (moving light source) relates zonal corrections to zonal readings. Zonal readings can be entered manually to ascertain the impact on the Ronchigrams.
 	<p>The Ronchi Calculator measures slopes, not surface profile. See <a href='JoyOfMirrorMaking/16 inch F3 meniscus mirror making class.html#zones' target='_blank'>my comments dealing with kinks and slopes</a>.
 	<p>Look <a href='https://www.youtube.com/watch?v=NVlI_PUor-0' target='_blank'>here for a video explaining how to use the zonal slope errors</a>.
 	<p>For more, see <a href='ratemirrors.html' target='_blank'>Rating a Mirror</a> and <a href='NewtDesigner.html#diffractionAiryDisk' target='_blank'>Newtonian Telescope Designer, section on the Airy Disk</a>.

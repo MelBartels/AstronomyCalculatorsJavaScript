@@ -49,17 +49,16 @@ html {
 
 .floatLeftDiv {
 	float: left;
-	padding: 10px;
 }
 
-
-#tapeBandsDiv {
-	width: 1500px;
+#matchBandsNotesDiv {
+	width: 33vw;
+	background: #ffffff;
 }
 
-.floatLeftDiv {
-	float: left;
-	padding: 5px;
+#matchBandsDiv {
+	 width: 500px;
+	background: #ffffff;
 }
 
 .clearFloat {
