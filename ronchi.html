@@ -36,7 +36,7 @@
 	Units
 	<input name='UOM' value='inches' type='radio'>inches
 	<input name='UOM' value='metric' type='radio'>mm
-	&emsp; &emsp; <input id='btnDefaults'  value='Reset to defaults'  type='button'>
+	&emsp; &emsp; <input id='btnResetCalculator'  value='Reset calculator'  type='button'>
 	<br>
 	<br>Mirror diameter <input class='inputText' name='mirrorDia' value='12' onfocus='select()' type='text'>
 	<br>Radius of curvature (RoC) <input class='inputText' name='radiusOfCurvature' value='120' onfocus='select()' type='text'>
@@ -91,7 +91,7 @@
 	<br>Adjust 'invert bands', 'parabolic correction', 'RoC offset', 'slide bands'.
 	<br>Finally adjust individual 'zonal corrections' to align red and blue lines.
 	<br>Double the grating frequency for finer inspection. Change 'invert bands' as needed.
-	<br>How low can you bring the average band deviation? Less than 0.5% is a good match up.
+	<br>How low can you bring the average band deviation?
 </div>
 
 <div id='matchBandsDiv' class='floatLeftDiv'> <!-- text and canvas added in JavaScript --> </div>
@@ -110,6 +110,7 @@
 	<br>
 	<br>My 16 inch F2.9 mirror analyzed &emsp;
 	<br><input id='btnPasteExampleRonchigram16Inside'  value='inside RoC'  type='button' class='exBtn'>
+	<br><input id='btnPasteExampleRonchigram16Doubled' value='doubled'     type='button' class='exBtn'>
 </div>
 
 <div class='floatLeftDiv'>
