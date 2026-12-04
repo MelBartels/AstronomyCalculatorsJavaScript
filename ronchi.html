@@ -88,10 +88,10 @@
 <div id='matchBandsNotesDiv' class='floatLeftDiv'>
 	<b>Ronchi Tape Band Matchup Notes:</b>
 	<br>Blue lines show pasted Ronchigram band centers. Red lines indicate where bands should lie.
+	<br>Prep the Ronchigram by aligning vertically then slightly blurring the image.
 	<br>Adjust 'invert bands', 'parabolic correction', 'RoC offset', 'slide bands'.
 	<br>Finally adjust individual 'zonal corrections' to align red and blue lines.
-	<br>Double the grating frequency for finer inspection. Change 'invert bands' as needed.
-	<br>How low can you bring the average band deviation?
+	<br>How low can you bring the average band deviation? 0.5% is a good target.
 </div>
 
 <div id='matchBandsDiv' class='floatLeftDiv'> <!-- text and canvas added in JavaScript --> </div>
@@ -99,18 +99,21 @@
 <div class='clearFloat'></div>
 <br>
 
-<div class='floatLeftDiv'>
+<div id='exampleDiv' class='floatLeftDiv'>
 	<br><b>Examples:</b>
 	<br>
-	<br>My 13.2 inch F3 mirror
-	<br><input id='btnPasteExampleRonchigram13Inside'  value='inside RoC'  type='button' class='exBtn'>
-	<br><input id='btnPasteExampleRonchigram13Outside' value='outside RoC' type='button' class='exBtn'>
-	<br><input id='btnPasteExampleRonchigram13Doubled' value='doubled'     type='button' class='exBtn'>
-	<br><input id='btnPasteExampleRonchigramGrid'      value='grid'        type='button' class='exBtn'>
+	<br><a href='ZipDob/ZipDob.html' target='_blank'>My 13.2 inch F3 mirror</a>
 	<br>
-	<br>My 16 inch F2.9 mirror analyzed &emsp;
-	<br><input id='btnPasteExampleRonchigram16Inside'  value='inside RoC'  type='button' class='exBtn'>
-	<br><input id='btnPasteExampleRonchigram16Doubled' value='doubled'     type='button' class='exBtn'>
+	<br><input id='btnPasteExampleRonchigram13Inside'  value='inside RoC'          type='button'>
+	<br>
+	<br>(Ignores Tape Band Match)
+	<br><input id='btnPasteExampleRonchigram13Outside' value='outside RoC doubled' type='button'>
+	<br><input id='btnPasteExampleRonchigramGrid'      value='grid'                type='button'>
+	<br>
+	<br>
+	<br><A href='16/16 inch log.html' target='_blank'>My 16 inch F2.9 mirror</a>
+	<br>
+	<br><input id='btnPasteExampleRonchigram16Inside'  value='inside RoC' type='button'>
 </div>
 
 <div class='floatLeftDiv'>
@@ -522,11 +525,8 @@
 	<a name='double'></a>
 	<h4>The double Ronchi test</h4>
 	
-	<p>The software's grating frequency can be doubled to improve the matching resolution. For example, using a 65 bars per inch grating with a software grating frequency set to 130. When doubling the software's grating frequency, do not change any other parameters, at least initially. Here is my 13 inch F3 example with doubled bands.<br>
+	<p>The software's grating frequency can be doubled to improve the matching resolution and avoid the diffraction effects of high count gratings. For example, using a 65 bars per inch grating with a software grating frequency set to 130. When doubling the software's grating frequency, do not change any other parameters, at least initially. Here is my 13 inch F3 example with doubled bands.<br>
 		<img alt='' loading='' class='bigImage' src='RonchiExamples\13F3 double Ronchi.jpg'>	
-
-	<p>The software's grating frequency can even be quadruped for best discernment on the software nulled Ronchigram. For example, using a 65 bars per inch grating with a software grating frequency set to 260. Here is my 16 inch F2.9 meniscus that's 0.4 inches thick with zonal correction adjustments to straighten the bands.<br>
-		<img alt='' loading='' class='bigImage' src='RonchiExamples\16F2.9 quadruple Ronchi zonal adjusted.jpg'>
 
 	<a name='grid'></a>
 	<h4>The grid or Hartmann test</h4>
@@ -632,7 +632,7 @@
 
 	<p>An article on the Mosby Null test including some Ronchi math can be found at <a href='http://bobmay.astronomy.net/misc/mosby.htm' target='_blank'>http://bobmay.astronomy.net/misc/mosby.htm</a>.
 
-	<h4>by Mel Bartels, 1992; last update 1-Dec-2026</h4>
+	<h4>by Mel Bartels, 1992; last update 2-Dec-2026</h4>
 	<br>
 	<br>
 </div>

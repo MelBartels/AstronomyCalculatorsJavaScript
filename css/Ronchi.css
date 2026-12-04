@@ -60,12 +60,12 @@ html {
 	background: #ffffff;
 }
 
-.clearFloat {
-	clear: both;
+#exampleDiv {
+	width:250px;
 }
 
-.exBtn {
-	width: 85px;
+.clearFloat {
+	clear: both;
 }
 
 @media all and (min-width: 0px) {
