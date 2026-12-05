@@ -53,16 +53,19 @@
 	<br>Invert bands
 	<input name='invertBands' value='on' type='radio'>on
 	<input name='invertBands' value='off' type='radio'>off
+	<br>Thin bands
+	<input name='thinBands' value='on' type='radio'>on
+	<input name='thinBands' value='off' type='radio'>off
+	<br>Slide bands horiz
+	<input class='inputText' name='RonchiBandsLeftRight' value='0' onfocus='select()' type='number' step='0.1' min='-0.5' max='0.5'>
+	<input id='sliderRonchiBandsLeftRight' min='-0.5' max='0.5' step='0.1' type='range'/>
+	<br>Circular zonal rulers <input class='inputText' name='circularZonalRulerCount' value='4' onfocus='select()' type='text'>
 	<br>Nulled bullseye zones
 	<input name='showBullseyeZones' value='on' type='radio'>on
 	<input name='showBullseyeZones' value='off' type='radio'>off
 	<br>Ronchi grid/Hartmann
 	<input name='RonchiGrid' value='on' type='radio'>on
 	<input name='RonchiGrid' value='off' type='radio'>off
-	<br>Slide bands horiz
-	<input class='inputText' name='RonchiBandsLeftRight' value='0' onfocus='select()' type='number' step='0.1' min='-0.5' max='0.5'>
-	<input id='sliderRonchiBandsLeftRight' min='-0.5' max='0.5' step='0.1' type='range'/>
-	<br>Circular zonal rulers <input class='inputText' name='circularZonalRulerCount' value='4' onfocus='select()' type='text'>
 	<br>
 	<br>Show pasted image
 	<input name='pastedImageActive' value='on' type='radio'>on
@@ -82,6 +85,7 @@
 
 <div id='RonchigramMatchDiv' class='floatLeftDiv'> <!-- canvas added in JavaScript --> </div>
 <div id='RonchigramNullDiv' class='floatLeftDiv'> <!-- canvas added in JavaScript --> </div>
+<div id='RonchigramTestDiv' class='floatLeftDiv'> <!-- canvas added in JavaScript; only used for testing --> </div>
 <div class='clearFloat'></div>
 <br>
 
@@ -628,7 +632,7 @@
 	<p>Here are two plots of the parabolic distortion of the default first Ronchigram where 'y=0' is across the mirror's center and 'y=62' is halfway towards the top edge:<br>
 	<img alt='' loading='' class='bigImage' src='JoyOfMirrorMaking\parabolic distortion spreadsheet.jpg'>
 
-	<h4>by Mel Bartels, 1992; last update 2-Dec-2026</h4>
+	<h4>by Mel Bartels, 1992; last update 5-Dec-2026</h4>
 	<br>
 	<br>
 </div>
