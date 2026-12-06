@@ -2,7 +2,7 @@
 <html lang='en'>
 <head>
 	<title>Ronchi Calculator</title>
-	<meta content='Ronchi Test Calculator: match, tape band, null and grid/Hartmann tests' name='description'>
+	<meta content='Ronchi Test Calculator: match, tape band, null, thin and grid/Hartmann tests' name='description'>
 	<meta content='Mel Bartels' name='author'>
 	<meta content='text/html; charset=utf-8' http-equiv='content-type'>
 	<meta content='initial-scale=1' name='viewport'>
@@ -12,7 +12,7 @@
 <body>
 
 <div id='topDiv'>
-	<h2 class='title'>Ronchi Test Calculator: match, tape band, null and grid/Hartmann tests</h2>
+	<h2 class='title'>Ronchi Test Calculator: match, tape band, null, thin and grid/Hartmann tests</h2>
 </div>
 
 <div class='grid-container'>
@@ -23,6 +23,7 @@
 	<div class='grid-item'>	<a href='#instructions'>Instructions</a>    </div>
 	<div class='grid-item'>	<a href='#RonchiTape'>Ronchi Tape Test</a>  </div>
 	<div class='grid-item'>	<a href='#null'>Software nulling</a>        </div>
+	<div class='grid-item'>	<a href='#thin'>Software thinning</a>       </div>
 	<div class='grid-item'>	<a href='#double'>Double Ronchi test</a>    </div>
 	<div class='grid-item'>	<a href='#grid'>Grid/Hartmann test</a>      </div>
 	<div class='grid-item'>	<a href='#wire'>Ronchi wire test</a>        </div>
@@ -92,7 +93,7 @@
 <div id='matchBandsNotesDiv' class='floatLeftDiv'>
 	<b>Ronchi Tape Band Matchup Notes:</b>
 	<br>Blue lines show pasted Ronchigram band centers. Red lines indicate where bands should lie.
-	<br>Prep the Ronchigram by aligning vertically then slightly blurring the image.
+	<br>Prep the Ronchigram by rotating to align vertically then slightly blurring the image. Clip the extreme edges of diffraction effects.
 	<br>Adjust 'invert bands', 'parabolic correction', 'RoC offset', 'slide bands'.
 	<br>Finally adjust individual 'zonal corrections' to align red and blue lines.
 	<br>How low can you bring the average band deviation? 0.5% is a good target.
@@ -108,16 +109,17 @@
 	<br>
 	<br><a href='ZipDob/ZipDob.html' target='_blank'>My 13.2 inch F3 mirror</a>
 	<br>
-	<br><input id='btnPasteExampleRonchigram13Inside'  value='inside RoC'          type='button'>
+	<br><input id='btnPasteExampleRonchigram13Inside'     value='inside RoC'          type='button'>
 	<br>
 	<br>(Ignores Tape Band Match)
-	<br><input id='btnPasteExampleRonchigram13Outside' value='outside RoC doubled' type='button'>
-	<br><input id='btnPasteExampleRonchigramGrid'      value='grid'                type='button'>
+	<br><input id='btnPasteExampleRonchigram13Outside'    value='outside RoC doubled' type='button'>
+	<br><input id='btnPasteExampleRonchigramGrid'         value='grid'                type='button'>
 	<br>
 	<br>
 	<br><A href='16/16 inch log.html' target='_blank'>My 16 inch F2.9 mirror</a>
 	<br>
-	<br><input id='btnPasteExampleRonchigram16Inside'  value='inside RoC' type='button'>
+	<br><input id='btnPasteExampleRonchigram16Inside'     value='inside RoC'          type='button'>
+	<br><input id='btnPasteExampleRonchigram16InsideThin' value='inside RoC thinned'  type='button'>
 </div>
 
 <div class='floatLeftDiv'>
@@ -177,6 +179,7 @@
 	<p>To <b>match</b> bands, drag and drop your mirror's Ronchigram, or copy and paste it into the browser page (if necessary, open the image in a program then copy from there). To remove the image press the escape key. Match by adjusting the grating offset.
 	<p><b>Match the edge first</b>. This mimics how we focus a star.
 	<p>The <b>software nulled</b> Ronchigram shows the mirror de-parabolized. Bands that are not straight indicate zones that are under or over corrected.
+	<p>And the bands can be <b>thinned</b> for more precise inspection.
 	<p>After a Ronchigram is pasted into the webpage, <b>'Ronchi Tape Band Matchup'</b> appears. Follow the notes.
 	<p>The <b>grid</b> analyzes Ronchigrams made with a grid grating or a Hartmann mask across the mirror's face. See <a href='#grid'>grid testing section</a>.
 	<br><br>
@@ -193,7 +196,7 @@
 	<br>Also see my <a href='PitchLapCalc.html' target='_blank'>pitch lap calculator</a> for strokes and lap patterns to match with polishing down the relatively high zones of the mirror.
 	<br><br>
 
-	<h4>Milles-Lacroix tolerance envelope notes</h4>
+	<h4>Millies-Lacroix tolerance envelope notes</h4>
 	<p>If the mirror's zonal slopes are within the tolerance envelope, then the reflected light rays geometrically pass through the Airy disk.
 	<p>While the mirror's center rays reflect nearly straight through the Airy disk, the mirror's edge rays are angled through the Airy disk. Consequently the mirror's edge is more constrained than the mirror's center. This creates a tolerance envelope that looks like a tornado.
 	<p>A zone that sits 'high' on the M-L graph is undercorrected and high. That zone needs more polishing.
@@ -292,6 +295,7 @@
 		<p>
 		<li>Enhance by matching using software nulled and straightened bands. A 1/4th wavefront undercorrected 12 inch F5 mirror shows a mismatch.
 		<p><img alt='' loading='' class='' src='JoyOfMirrorMaking/matching Ronchigram discerns small errors.jpg'>
+		   <img alt='' loading='' class='' src='JoyOfMirrorMaking/12F5 quarter wavefront thin comparison.jpg'>
 		<li>I use the Ronchi Tape Band test during mirror parabolizing. It is so easy, lightning quick and accurate, allowing me to concentrate on what's important: the next step in the parabolizing process. Of all the many mirror tests I've used, this is by far the best. See the <a href='#RonchiTape' target='_blank'>section elsewhere on this webpage</a>.
 		<p>
 		<li>Make a full sized print out of the bands then place behind the mirror. This presumes that the mirror's backside is polished.
@@ -526,6 +530,12 @@
 		<img alt='' loading='' class='bigImage' src='JoyOfMirrorMaking\bullseye.jpg'>
 		<img alt='' loading='' class='bigImage' src='JoyOfMirrorMaking\bullseye 25F2.6 example.jpg'>
 
+	<a name='thin'></a>
+	<h4>Software thinning</h4>
+	
+	<p>The bands can be thinned. This applies to both the parabolic view and the nulled de-parabolized view. This permits a more careful comparison.<br>
+	<img alt='' loading='' class='bigImage' src='RonchiExamples\13G3 outside RoC thin comparison.jpg'>		
+	
 	<a name='double'></a>
 	<h4>The double Ronchi test</h4>
 	
