@@ -47,7 +47,8 @@
 	<br>
 	<br>Grating freq. (bars per unit of meas.) <input class='inputText' name='gratingFreq' value='100' onfocus='select()' type='text'>
 	<br>Grating offset RoC <input class='inputText' name='gratingROCOffset' value='-0.2' onfocus='select()' type='number' step='0.002'>
-	<input id='sliderROCOffset' min='-1' max='1' step='0.002' type='range'/>
+	<br>&emsp; <input id='sliderROCOffset' min='-1.5' max='1.5' step='0.002' type='range'/>
+	<br>
 	<br>Parab. correction <input class='inputText' name='userParabolicCorrection' value='1.0' onfocus='select()' type='number' step='0.1'>
 	<input id='sliderParabolicCorrection' min='0' max='2' step='0.02' type='range'/>
 	<br>
@@ -75,6 +76,7 @@
 	&emsp; name <input class='inputTextLong' id='pastedImageName' value='' onfocus='select()'>
 	<br>x offset <input class='inputText' id='pastedImageOffsetX' value='0' onfocus='select()' type='number' step='1'>
 	&emsp; y offset <input class='inputText' id='pastedImageOffsetY' value='0' onfocus='select()' type='number' step='1'>
+	<br>rotate (deg) <input class='inputText' id='rotateImageDeg' value='0' onfocus='select()' type='number' step='0.5'>
 	<br>
 	<br>Save and get data using local storage
 	<br><input id='btnPutData' value='Save data named ' type='button'>
@@ -642,7 +644,7 @@
 	<p>Here are two plots of the parabolic distortion of the default first Ronchigram where 'y=0' is across the mirror's center and 'y=62' is halfway towards the top edge:<br>
 	<img alt='' loading='' class='bigImage' src='JoyOfMirrorMaking\parabolic distortion spreadsheet.jpg'>
 
-	<h4>by Mel Bartels, 1992; last update 6-Dec-2026</h4>
+	<h4>by Mel Bartels, 1992; last update 7-Dec-2026</h4>
 	<br>
 	<br>
 </div>

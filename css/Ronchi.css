@@ -42,7 +42,12 @@ html {
 	width: 75px;
 }
 
-#sliderROCOffset, #sliderParabolicCorrection {
+#sliderROCOffset {
+	width: 350px;
+	vertical-align: middle;
+}
+
+#sliderParabolicCorrection, #sliderRonchiBandsLeftRight {
 	width: 150px;
 	vertical-align: middle;
 }
@@ -56,7 +61,7 @@ html {
 }
 
 #matchBandsDiv {
-	 width: 500px;
+	 width: 600px;
 	background: #ffffff;
 }
 
