@@ -97,7 +97,7 @@
 	<br>-Blue lines show pasted Ronchigram band centers. Red lines indicate where bands should lie.
 	<br>-Prep the Ronchigram by cropping the image to the mirror's edges ensuring a square shape. Cover any edge diffraction effects. Smooth as needed.
 	<br>-Adjust 'invert bands', 'parabolic correction', 'RoC offset', 'slide bands'. Finally adjust individual 'zonal corrections' to align red and blue lines.
-	<br>-How low can you bring the Tape Band Matchup deviation? 0.5% is a good target.
+	<br>-How low can you bring the Tape Band Matchup deviation? Under 1% is a good target.
 </div>
 
 <div id='matchBandsDiv' class='floatLeftDiv'> <!-- text and canvas added in JavaScript --> </div>
@@ -108,17 +108,18 @@
 <div id='exampleDiv' class='floatLeftDiv'>
 	<br><b>Examples:</b>
 	<br>
+	<br><a href='8F3 bino/8F3 Binoscope.html' target='_blank'>My 8 inch F3.1 mirror</a>
+	<br><input id='btnPasteExampleRonchigram8Inside'      value='inside RoC'          type='button'>
+	<br><input id='btnPasteExampleRonchigram8InsideThin'  value='inside RoC thinned'  type='button'>
+	<br><input id='btnPasteExampleRonchigram8InsideDbl'   value='inside RoC doubled'  type='button'>
+	<br>
 	<br><a href='ZipDob/ZipDob.html' target='_blank'>My 13.2 inch F3 mirror</a>
-	<br>
 	<br><input id='btnPasteExampleRonchigram13Inside'     value='inside RoC'          type='button'>
-	<br>
-	<br>(Ignores Tape Band Match)
+	<br>(ignores Tape Band Match)
 	<br><input id='btnPasteExampleRonchigram13Outside'    value='outside RoC doubled' type='button'>
 	<br><input id='btnPasteExampleRonchigramGrid'         value='grid'                type='button'>
 	<br>
-	<br>
 	<br><A href='16/16 inch log.html' target='_blank'>My 16 inch F2.9 mirror</a>
-	<br>
 	<br><input id='btnPasteExampleRonchigram16Inside'     value='inside RoC'          type='button'>
 	<br><input id='btnPasteExampleRonchigram16InsideThin' value='inside RoC thinned'  type='button'>
 </div>
@@ -355,7 +356,7 @@
 	<p>Set up the Ronchi Calculator for your mirror. The calculator needs you to select a unit of measurement, say inches or millimeters, then enter the mirror's diameter and grating frequency in those unit of measurements. The calculator also needs the focal ratio (or focal length or radius of curvature) to know how to computer the parabolic curves.
 
 	<p>If the bands are perfectly straight and fit perfectly within the red ruler marks, then you are done! This will not be the case though until the mirror is finished. What will be apparent is a bowing of the bands. Start analyzing by adjusting the 'Parab. correction =' value. If the bands bow outward in the center then the mirror is overcorrected. If the bands bow inward towards the center then the mirror is undercorrected. The goal is to make the bands straight by adjusting the parabolic correction.
-	
+
 	<p>Adjust the grating offset during to center the bands on the red ruler markings as best as possible.
 
 	<p>By noting any turned edge and degree of parabolic correction, you will often know what needs to be done to the mirror. For how to accomplish the polishing action, see my <a href='JoyOfMirrorMaking/Parabolizing.html' target='_blank'>parabolizing webpage</a>.
@@ -533,15 +534,15 @@
 
 	<a name='thin'></a>
 	<h4>Software thinning</h4>
-	
+
 	<p>The bands can be thinned. This applies to both the parabolic view and the nulled de-parabolized view. This permits a more careful comparison.<br>
-	<img alt='' loading='' class='bigImage' src='RonchiExamples\13G3 outside RoC thin comparison.jpg'>		
-	
+	<img alt='' loading='' class='bigImage' src='RonchiExamples\13G3 outside RoC thin comparison.jpg'>
+
 	<a name='double'></a>
 	<h4>The double Ronchi test</h4>
-	
+
 	<p>The software's grating frequency can be doubled to improve the matching resolution and avoid the diffraction effects of high count gratings. For example, using a 65 bars per inch grating with a software grating frequency set to 130. When doubling the software's grating frequency, do not change any other parameters, at least initially. Here is my 13 inch F3 example with doubled bands.<br>
-		<img alt='' loading='' class='bigImage' src='RonchiExamples\13F3 double Ronchi.jpg'>	
+		<img alt='' loading='' class='bigImage' src='RonchiExamples\13F3 double Ronchi.jpg'>
 
 	<a name='grid'></a>
 	<h4>The grid or Hartmann test</h4>
@@ -557,7 +558,7 @@
 
 	<p>Two Matching Ronchigram Grid tests of my 25 inch [64cm] F2.6 mirror. The first while parabolizing was underway, the second when finished. Here I synthesized the grids by taking Ronchigrams vertically and horizontally, then combining them.<br>
 		<img alt='' loading='' class='bigImage' src='JoyOfMirrorMaking\25F2.6 MRGs.jpg'>
-		
+
 	<p>Hartmann images can be pasted directly into the Ronchi Calculator. And analyzed using the grid option.<br>
 		<img alt='' loading='' class='' src='RonchiExamples\22 inch f4.5 71 holes per inch Hartmann mask over mirror 2.jpg'>
 
@@ -643,7 +644,7 @@
 	<p>Here are two plots of the parabolic distortion of the default first Ronchigram where 'y=0' is across the mirror's center and 'y=62' is halfway towards the top edge:<br>
 	<img alt='' loading='' class='bigImage' src='JoyOfMirrorMaking\parabolic distortion spreadsheet.jpg'>
 
-	<h4>by Mel Bartels, 1992; last update 8-Dec-2026</h4>
+	<h4>by Mel Bartels, 1992; last update 10-Dec-2026</h4>
 	<br>
 	<br>
 </div>
