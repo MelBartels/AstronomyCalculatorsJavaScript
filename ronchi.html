@@ -61,8 +61,8 @@
 	<br>Thin bands
 	<input name='thinBands' value='on' type='radio'>on
 	<input name='thinBands' value='off' type='radio'>off
-	<br>Wavefront tolerance envelope
-	<input class='inputText' name='wavefrontTolerance' value='0' onfocus='select()' type='number' step='0.25' min='0'>
+	<br>Milies-Lacroix tolerance envelope
+	<input class='inputText' name='MLToleranceEnvelope' value='1' onfocus='select()' type='number' step='1' min='0'>
 	<br>Circular zonal rulers <input class='inputText' name='circularZonalRulerCount' value='4' onfocus='select()' type='text'>
 	<br>Nulled bullseye zones
 	<input name='showBullseyeZones' value='on' type='radio'>on
@@ -89,6 +89,7 @@
 </div>
 
 <div id='RonchigramMatchDiv' class='floatLeftDiv'> <!-- canvas added in JavaScript --> </div>
+<div class='floatLeftDiv'> &emsp; </div>
 <div id='RonchigramNullDiv' class='floatLeftDiv'> <!-- canvas added in JavaScript --> </div>
 <div id='imageRotationDiv' class='floatLeftDiv'> <!-- canvas added in JavaScript --> </div>
 <div id='RonchigramMLTolerancesDiv' class='floatLeftDiv'> <!-- canvases added in JavaScript --> </div>
@@ -188,10 +189,6 @@
 	<br>The <b>grid</b> analyzes Ronchigrams made with a grid grating or a Hartmann mask across the mirror's face. See <a href='#grid'>grid testing section</a>.
 	<br><br>
 
-	<h4>Wavefront tolerance envelope</h4>
-	<p>When a non-zero wavefront tolerance is entered and bands are thinned, a tolerence enveloped calculated from the wavefont error is displayed. For the envelope to make sense in the nulled Ronchigram, do not adjust the zonal correction factors from 1.
-	<br>When the wavefront tolerance is set to 0, then the tolerance envelop dis not displayed and zonal correction factors can be entered to distort the pasted Ronchigram to best fit the rulers.
-
 	<h4>Zonal slope errors notes</h4>
 	<p>The center zone is zero and the edge zone is 1. Zones can be entered in any order.
 	<br>The correction factor is the parabolic correction for the zone, ranging from 0 for spherical to 1 for full parabolic correction.
@@ -207,6 +204,7 @@
 	<h4>Millies-Lacroix tolerance envelope notes</h4>
 	<p>If the mirror's zonal slopes are within the tolerance envelope, then the reflected light rays geometrically pass through the Airy disk.
 	<br>While the mirror's center rays reflect nearly straight through the Airy disk, the mirror's edge rays are angled through the Airy disk. Consequently the mirror's edge is more constrained than the mirror's center. This creates a tolerance envelope that looks like a tornado.
+	<br>A mirror that just fits within the Millies-Lacroix tolerance envelop has a wavefront error of approximiately 1/7th wave.
 	<br>A zone that sits 'high' on the M-L graph is undercorrected and high. That zone needs more polishing.
 	<br>All M-L tolerance tornadoes have the same shape when normalized.
 	<br><img alt='' loading='' class='' src='JoyOfMirrorMaking/MLToleranceTornado12F5.jpg'><br>
