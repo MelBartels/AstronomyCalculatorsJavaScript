@@ -598,7 +598,7 @@
 
 	<p>The bands can be thinned for precise positioning.
 
-	<p>Back on the initial Ronchi display with the pasted image overlaid, a tolerance envelope can be displayed. This tolerance envelope appears on the software nulled, de-parabolized view. Zonal error corrections are disabled when the tolerance envelope is displayed because they will alter the tolerance envelope's position. It is either one or the other, that is, either turn on the zonal corrections or the tolerance envelope, but not both at the same time.
+	<p>Back on the initial Ronchi display with the pasted image overlaid, a tolerance envelope can be displayed when the bands are thinned. This tolerance envelope appears on the software nulled, de-parabolized view. Zonal error corrections are disabled when the tolerance envelope is displayed because they will alter the tolerance envelope's position. It is either one or the other, that is, either turn on the zonal corrections or the tolerance envelope, but not both at the same time.
 
 	<p>It is possible to reverse this strategy: instead of distorting the calculated bands, the pasted image's bands could be altered. But that's not how I developed the program, starting with a version in C for the 286 PC running Windows or DOS in 1992. The core of that original code, converted from C to JavaScript, lives on in the current version.
 
@@ -646,8 +646,7 @@
 
 	<p>The spherical surface has a constant factor of gratingOffset * 2 across all zones, resulting in straight bands. Whereas the paraboloidal surface factor is:
 
-	<p>(RoC + gratingOffset * 2 - zonalRoC) * zoneLocationOnMirrorSurface / zonalRoC
-	<br>where zonalRoC = RoC + mirrorZone^2 / RoC.
+	<p>(RoC + gratingOffset * 2 - zonalRoC) * zoneLocationOnMirrorSurface / zonalRoC where zonalRoC = RoC + mirrorZone^2 / RoC.
 
 	<p>Parabolic distortion then = paraboloidal factor / spherical factor. These values are saved for all x,y in a quadrant of the Ronchigram.
 
@@ -666,7 +665,7 @@
 	<p>Here are two plots of the parabolic distortion of the default first Ronchigram where 'y=0' is across the mirror's center and 'y=62' is halfway towards the top edge:<br>
 	<img alt='' loading='' class='bigImage' src='JoyOfMirrorMaking\parabolic distortion spreadsheet.jpg'>
 
-	<h4>by Mel Bartels, 1992; last update 14-Dec-2026</h4>
+	<h4>by Mel Bartels, 1992; last update 16-Dec-2026</h4>
 	<br>
 	<br>
 </div>
