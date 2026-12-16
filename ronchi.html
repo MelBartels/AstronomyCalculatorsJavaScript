@@ -28,6 +28,7 @@
 	<div class='grid-item'>	<a href='#grid'>Grid/Hartmann test</a>      </div>
 	<div class='grid-item'>	<a href='#wire'>Ronchi wire test</a>        </div>
 	<div class='grid-item'>	<a href='#atFocus'>At focus</a>	            </div>
+   	<div class='grid-item'>	<a href='#works'>How it works</a>           </div>
    	<div class='grid-item'>	<a href='#math'>Math</a>                    </div>
 </div>
 
@@ -545,7 +546,7 @@
 
 	<p>The bands can be thinned. This applies to both the parabolic view and the nulled de-parabolized view. This permits a more careful comparison.<br>
 	<img alt='' loading='' class='bigImage' src='RonchiExamples\13G3 outside RoC thin comparison.jpg'>
-	
+
 	<p>Here is a wonderfully made amateur 8 inch F5 mirror with the quarter wavefront tolerance envelope turned on.<br>
 	<img alt='' loading='' class='bigImage' src='RonchiExamples\Mark Peterson 7.91Dia 80.63RoC 80lpi one fourth wavefront envelope.jpg'>
 
@@ -585,6 +586,21 @@
 	<p>The Ronchi test can be used at the telescope's focus. As such it measures the entire optical system including all optics, thermal issues and seeing conditions. This test is commonly thought to be rather crude, in that any deviation from straight bands means a significant error. Used casually such a test ferrets out poor quality mirrors that have trouble with critical high magnification planetary and lunar viewing. At focus the test is half as sensitive as at the radius of curvature or at focus with an auto-collimating flat in the shop. But under the hypothesis that it is the optician that makes the mirror, not the test, can the Ronchi test at focus be used more critically?
 
 	<p>It is possible to extract critical information using a quality grating of greater than 100 bars per inch (lpi) [4 bars per millimeter] under good seeing conditions and thermally stabilized optics if the grating is slowly racked back and forth focus where one to three bands cross the illuminated disc. It is critical that the tester have experience judging how the Ronchi bands change dynamically. With care defects to 1/10 wavefront cam be discerned.
+
+	<a name='works'></a>
+	<h4>How the software works</h4>
+
+	<p>The Ronchi bands are calculated by dividing the mirror into pixels, e.g., a disc 600x600. For each pixel on the mirror's surface, its angle back to the light source is calculated. Then the software determines if the grating blocks the light or lets the light through between the grating's lines. If the light goes through, then that pixel on the mirror's face is made dark. An image is built up showing the Ronchi bands projected on the mirror's face as if you are looking through the grating at the mirror. Grating offset, parabolic correction and user zonal corrections alter the angle of the light between the mirror and the grating, acting to distort the Ronchi bands.
+
+	<p>The user's Ronchigram is pasted into this image. The pasted image is never altered. The game is to adjust the band locations via the grating offset, parabolic correction and user zonal corrections so that the bands perfectly fit over the Ronchi bands of the pasted image.
+
+	<p>This combined image is nulled or de-parabolized (see the math section) such that the pixels are redrawn with the parabolic correction removed. If it is an excellent mirror, then the nulled or de-parabolized bands from the user's Ronchigram will appear straight. Rulers are added where the bands should appear.
+
+	<p>The bands can be thinned for precise positioning.
+
+	<p>Back on the initial Ronchi display with the pasted image overlaid, a tolerance envelope can be displayed. This tolerance envelope appears on the software nulled, de-parabolized view. Zonal error corrections are disabled when the tolerance envelope is displayed because they will alter the tolerance envelope's position. It is either one or the other, that is, either turn on the zonal corrections or the tolerance envelope, but not both at the same time.
+
+	<p>It is possible to reverse this strategy: instead of distorting the calculated bands, the pasted image's bands could be altered. But that's not how I developed the program, starting with a version in C for the 286 PC running Windows or DOS in 1992. The core of that original code, converted from C to JavaScript, lives on in the current version.
 
 	<a name='math'></a>
 	<h4>Ronchi math</h4>
