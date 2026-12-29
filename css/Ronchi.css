@@ -57,12 +57,13 @@ html {
 }
 
 #matchBandsNotesDiv {
-	width: 800px;
+	width: 700px;
 }
 
 #matchBandsDiv {
 	 width: 600px;
 	background: #ffffff;
+	margin: 5px;
 }
 
 #exampleDiv {
