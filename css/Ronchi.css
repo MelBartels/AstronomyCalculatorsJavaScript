@@ -70,6 +70,10 @@ html {
 	width:250px;
 }
 
+#zonalCorrectionTableDiv {
+	width:550px;
+}	
+
 .clearFloat {
 	clear: both;
 }
